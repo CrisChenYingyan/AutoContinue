@@ -1,0 +1,10 @@
+{
+  "cdp_url": "http://127.0.0.1:9222",
+  "claude_url_match": "claude.ai",
+  "threshold": 90,
+  "control_path": "C:\\Users\\YingyanChen\\.claude\\auto_continue\\control.json",
+  "log_path": "C:\\Users\\YingyanChen\\.claude\\auto_continue\\monitor.log",
+  "usage_button_selector": "button[aria-label^=\"Usage\"]",
+  "five_hour_label": "5-hour limit",
+  "tz_offset_hours": 8
+}

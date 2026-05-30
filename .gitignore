@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.claude/settings.local.json
+config.json
+monitor.log
+control.json
+*.tmp
